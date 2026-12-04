@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Beruflicher Werdegang und Kernkompetenzen von Marcus Jenz – Senior Fullstack- &amp; Softwareentwickler mit Fokus auf Softwarearchitektur und Tech-Lead.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Marcus Jenz – Profil &amp; Werdegang">
+  <meta property="og:description"
+    content="Softwareentwickler mit über 10 Jahren Erfahrung, CPSA-F-Zertifizierung und Schwerpunkt auf Softwarearchitektur, Modernisierung und Tech-Lead.">
+
+  <title>Marcus Jenz – Profil &amp; Werdegang</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text-main: #18181b;
+      --text-body: #3f3f46;
+      --text-muted: #52525b;
+      --border: #e4e4e7;
+      --tag-bg: #f4f4f5;
+      --tag-text: #27272a;
+      --focus-ring: #2563eb;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --text-main: #f4f4f5;
+        --text-body: #d4d4d8;
+        --text-muted: #a1a1aa;
+        --border: #27272a;
+        --tag-bg: #18181b;
+        --tag-text: #e4e4e7;
+        --focus-ring: #60a5fa;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .cv-editorial {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    .cv-editorial .cv-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: 0 0 0.4rem;
+    }
+
+    .cv-editorial h1 {
+      font-size: clamp(1.85rem, 3.8vw, 2.5rem);
+      line-height: 1.15;
+      margin: 0 0 0.35rem;
+      font-weight: 650;
+    }
+
+    .cv-editorial .cv-role {
+      font-size: 1.15rem;
+      font-weight: 550;
+      color: var(--text-muted);
+      margin: 0 0 1.25rem;
+    }
+
+    .cv-editorial .cv-summary {
+      font-size: 1.05rem;
+      color: var(--text-body);
+      margin: 0 0 2.5rem;
+    }
+
+    .cv-editorial .cv-block {
+      border-top: 1px solid var(--border);
+      padding-top: 1.75rem;
+      margin-top: 1.75rem;
+    }
+
+    .cv-editorial h2 {
+      font-size: 1.15rem;
+      margin: 0 0 1.25rem;
+      font-weight: 650;
+    }
+
+    .cv-editorial .cv-item {
+      margin-bottom: 1.5rem;
+      break-inside: avoid;
+    }
+
+    .cv-editorial .cv-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-editorial .cv-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .cv-editorial h3 {
+      font-size: 1rem;
+      margin: 0 0 0.35rem;
+      font-weight: 600;
+    }
+
+    .cv-editorial .cv-item p,
+    .cv-editorial .cv-item ul {
+      margin: 0;
+      color: var(--text-body);
+    }
+
+    .cv-editorial .cv-item .cv-credential-id {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      margin-top: 0.15rem;
+    }
+
+    .cv-editorial .cv-item ul {
+      padding-left: 1.2rem;
+    }
+
+    .cv-editorial .cv-item li {
+      margin-bottom: 0.25rem;
+    }
+
+    .cv-editorial .cv-skill-groups {
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    .cv-editorial .cv-skill-group-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin: 0 0 0.45rem;
+    }
+
+    .cv-editorial .cv-tags {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .cv-editorial .cv-tags li {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+    }
+
+    .cv-editorial a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: var(--text-muted);
+      text-underline-offset: 3px;
+    }
+
+    .cv-editorial a:hover {
+      color: var(--text-main);
+      text-decoration-color: currentColor;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 15mm 14mm;
+    }
+
+    @media print {
+      :root {
+        --bg: #ffffff;
+        --text-main: #000000;
+        --text-body: #222222;
+        --text-muted: #444444;
+        --border: #cccccc;
+        --tag-bg: #f4f4f5;
+        --tag-text: #000000;
+      }
+
+      body {
+        font-size: 10pt;
+        line-height: 1.42;
+      }
+
+      .cv-editorial {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .cv-editorial .cv-role {
+        margin-bottom: 0.75rem;
+      }
+
+      .cv-editorial .cv-summary {
+        margin-bottom: 1rem;
+      }
+
+      .cv-editorial .cv-block {
+        padding-top: 0.85rem;
+        margin-top: 0.85rem;
+      }
+
+      .cv-editorial h2,
+      .cv-editorial h3,
+      .cv-editorial .cv-skill-group-title {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .cv-editorial .cv-item,
+      .cv-editorial .cv-skill-group {
+        margin-bottom: 0.85rem;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .cv-editorial .cv-skill-groups {
+        gap: 0.65rem;
+      }
+
+      .cv-editorial .cv-tags {
+        gap: 0.35rem;
+      }
+
+      .cv-editorial .cv-tags li {
+        border: 1px solid #d4d4d8;
+        padding: 0.18rem 0.5rem;
+        font-size: 0.8rem;
+      }
+
+      .cv-editorial a {
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="cv-editorial" aria-label="Beruflicher Werdegang">
+    <header class="cv-header">
+      <p class="cv-kicker">Profil &amp; Werdegang</p>
+      <h1>Marcus Jenz</h1>
+      <p class="cv-role">Senior Fullstack- &amp; Softwareentwickler</p>
+      <p class="cv-summary">
+        Softwareentwickler mit über 10 Jahren Berufserfahrung und CPSA-F-Zertifizierung mit Schwerpunkt auf
+        Softwarearchitektur, Modernisierung und Tech-Lead. Ich übersetze fachliche Anforderungen in belastbare
+        technische Strukturen, denke konsequent aus Business-Perspektive und begleite Teams pragmatisch und empathisch.
+      </p>
+    </header>
+
+    <section class="cv-block" aria-labelledby="heading-experience">
+      <h2 id="heading-experience">Berufserfahrung</h2>
+
+      <article class="cv-item">
+        <div class="cv-meta">
+          <span class="cv-period"><time datetime="2026-03">03/2026</time> – <time
+              datetime="2026-09">09/2026</time></span>
+          <span class="cv-org">Leadity</span>
+        </div>
+        <h3>Senior Fullstack Webentwickler</h3>
+        <ul>
+          <li>Entwicklung von Fullstack-Anwendungen mit Vue.js und Laravel</li>
+          <li>Wartung, Optimierung und Weiterentwicklung bestehender Softwarekomponenten</li>
+          <li>Konzeption und Umsetzung neuer Funktionen im KPI-Modul zur präzisen Abbildung anspruchsvoller
+            Geschäftsprozesse</li>
+          <li>Implementierung und Anbindung von REST-APIs</li>
+        </ul>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-meta">
+          <span class="cv-period"><time datetime="2021-06">06/2021</time> – <time
+              datetime="2026-02">02/2026</time></span>
+          <span class="cv-org">moebel.de Einrichten &amp; Wohnen GmbH</span>
+        </div>
+        <h3>Senior Software Engineer</h3>
+        <ul>
+          <li>Konzipierung und Umsetzung neuer Features innerhalb einer komplexen Microservice-Landschaft gemeinsam mit
+            Stakeholdern</li>
+          <li>Betreuung und Unterstützung von Junior-Entwicklern und Auszubildenden</li>
+          <li>Schrittweise Migration von Legacy-Java-Systemen in eine moderne, performante PHP-Microservice-Architektur
+          </li>
+          <li>Sicherstellung von Performance und Zuverlässigkeit bei hoher Belastung und großen Datenmengen</li>
+        </ul>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-meta">
+          <span class="cv-period"><time datetime="2013-04">04/2013</time> – <time
+              datetime="2021-05">05/2021</time></span>
+          <span class="cv-org">Silpion IT-Solutions GmbH</span>
+        </div>
+        <h3>Softwareentwickler</h3>
+        <ul>
+          <li>Projektbasierte Arbeiten für unterschiedliche Kunden (Hanseatic Bank, Hörzu, About You, Otto &amp;
+            Starcar)</li>
+          <li>Fullstack Developer für verschiedene Webanwendungen (Starcar, Kompetenzmanagementsystem,
+            Konferenzmanagementsystem)</li>
+        </ul>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-meta">
+          <span class="cv-period"><time datetime="2011-06">06/2011</time> – <time
+              datetime="2013-04">04/2013</time></span>
+          <span class="cv-org">BeraCom GmbH &amp; Co. KG</span>
+        </div>
+        <h3>Mitarbeiter Customer Support</h3>
+        <ul>
+          <li>First- &amp; Secondlevel-Support für ein Kfz-Warenwirtschaftssystem</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-block" aria-labelledby="heading-education">
+      <h2 id="heading-education">Ausbildung &amp; Zertifizierungen</h2>
+
+      <article class="cv-item">
+        <div class="cv-meta">
+          <span class="cv-period"><time datetime="2024-10">10/2024</time></span>
+          <span class="cv-org">iSAQB® / Certible · Softwarearchitektur</span>
+        </div>
+        <h3>iSAQB® CPSA Foundation Level (CPSA-F)</h3>
+        <p class="cv-credential-id">
+          Nachweis-ID:
+          <a href="https://www.certible.com/de/verify/6607938e9473a17bc83db77d7b0b588b" target="_blank"
+            rel="noopener noreferrer" aria-label="Zertifikat bei Certible verifizieren (öffnet in neuem Tab)">
+            6607938e9473a17bc83db77d7b0b588b
+          </a>
+        </p>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-meta">
+          <span class="cv-period"><time datetime="2011">2011</time> – <time datetime="2020">2020</time></span>
+          <span class="cv-org">Hochschule für Angewandte Wissenschaften Hamburg · B.Sc.</span>
+        </div>
+        <h3>Angewandte Informatik</h3>
+      </article>
+    </section>
+
+    <section class="cv-block" aria-labelledby="heading-skills">
+      <h2 id="heading-skills">Kernkompetenzen &amp; Sprachen</h2>
+
+      <div class="cv-skill-groups">
+        <div class="cv-skill-group">
+          <h3 class="cv-skill-group-title">Web, Frameworks &amp; APIs</h3>
+          <ul class="cv-tags">
+            <li>Laravel</li>
+            <li>Symfony</li>
+            <li>Vue.js</li>
+            <li>TypeScript</li>
+            <li>REST</li>
+            <li>API Design</li>
+          </ul>
+        </div>
+
+        <div class="cv-skill-group">
+          <h3 class="cv-skill-group-title">Architektur, Daten &amp; Infrastruktur</h3>
+          <ul class="cv-tags">
+            <li>Softwarearchitektur</li>
+            <li>Microservices</li>
+            <li>Legacy-Modernisierung</li>
+            <li>Message Queueing</li>
+            <li>MySQL</li>
+            <li>NoSQL</li>
+            <li>MongoDB</li>
+            <li>Redis</li>
+            <li>Docker</li>
+            <li>CI/CD</li>
+            <li>AWS</li>
+          </ul>
+        </div>
+
+        <div class="cv-skill-group">
+          <h3 class="cv-skill-group-title">Arbeitsweise, Führung &amp; Sprachen</h3>
+          <ul class="cv-tags">
+            <li>Technical Leadership &amp; Mentoring</li>
+            <li>Stakeholder-Kommunikation</li>
+            <li>Agile Softwareentwicklung</li>
+            <li>AI Assisted Software Development</li>
+            <li>Deutsch (Muttersprache)</li>
+            <li>Englisch (fließend)</li>
+            <li>Spanisch (fließend)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
